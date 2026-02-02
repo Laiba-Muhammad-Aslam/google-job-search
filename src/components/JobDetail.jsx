@@ -3,7 +3,7 @@ import duration from '../utils/duration';
 
 export default function JobDetail({ job, setSelectedJob }) {
   return (
-    <div className="w-3/5 bg-[#2C2C2D] border-1 border-gray-700 flex flex-col">
+    <div className="w-3/5 bg-[#2C2C2D] border-1 border-gray-700 flex flex-col h-screen mt-27">
       <div className='p-6 flex items-center gap-4 justify-between'>
         <div className='flex items-center gap-4'>
           {

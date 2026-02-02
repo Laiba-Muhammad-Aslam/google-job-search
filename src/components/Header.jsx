@@ -1,6 +1,6 @@
 export default function Header() {
   return (
-    <div className="bg-[#2C2C2D] p-4 border-b border-gray-700">
+    <div className="bg-[#2C2C2D] p-4 border-b border-gray-700 fixed w-[100%] mb-5">
           <div className="flex items-center justify-between mb-4">
             <h1 className="text-xl text-white font-semibold">Jobs</h1>
 

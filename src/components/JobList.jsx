@@ -9,7 +9,7 @@ export default function JobList({jobs, selectedJob, setSelectedJob}) {
     //     {/* <JobCard /> */}
     // </div>
 
-    <div className="overflow-y-auto h-full">
+    <div className="overflow-y-auto h-full mt-30">
       {jobs.map((job) => (
         <JobCard
           key={job.id}
